@@ -1,31 +1,25 @@
 {
- "week": 2,
+ "week": 3,
  "runs": [
   {
-   "date": "2026-11-09",
+   "date": "2026-11-16",
+   "km": 6,
+   "pace": "6:40"
+  },
+  {
+   "date": "2026-11-18",
    "km": 5,
-   "pace": "6:40",
-   "doneKm": 5.0,
-   "donePace": "6:21",
-   "verdict": "a bit fast"
-  },
-  {
-   "date": "2026-11-11",
-   "km": 4,
    "pace": "6:50",
-   "time": "19:00",
-   "doneKm": 5.0,
-   "donePace": "6:50",
-   "verdict": "too long"
+   "time": "19:00"
   },
   {
-   "date": "2026-11-13",
-   "km": 10,
+   "date": "2026-11-20",
+   "km": 16,
    "pace": "7:15",
    "long": true
   }
  ],
- "coach": "Perfect 6:50 together on Wednesday! Friday's 10 km: easy, with walk breaks.",
+ "coach": "16 km Friday! Slow and chatty, walk every 9 minutes, snack on the walks.",
  "log": [
   {
    "date": "2026-11-11",
@@ -101,84 +95,84 @@
    "note": "Eased from 23 to 19 km: week 1 was 16 km (Wed missed), long run stays 10 so HR stays calm late."
   },
   "3": {
-   "mon": 5,
+   "mon": 6,
    "wed": 5,
-   "fri": 12,
+   "fri": 16,
    "sat": 0,
-   "note": "Long run +2 km a week from here."
+   "note": "Plan v3: long run jumps to 16 km. First run over 90 min: 30 g carbs/h."
   },
   "4": {
    "mon": 6,
    "wed": 6,
-   "fri": 14,
+   "fri": 18,
    "sat": 0,
-   "note": "First run over 90 min: start practising gels or dates."
+   "note": "30 g carbs/h."
   },
   "5": {
    "mon": 6,
    "wed": 6,
-   "fri": 16,
+   "fri": 20,
    "sat": 3,
-   "note": "Saturday recovery jog starts. Checkpoint 1 on Fri 4 Dec."
+   "note": "Checkpoint 1 Fri 4 Dec: 20 km pain-free. Saturday recovery jogs start."
   },
   "6": {
-   "mon": 6,
-   "wed": 7,
-   "fri": 18,
-   "sat": 4,
-   "note": "Try run 4 min / walk 1 min."
+   "mon": 5,
+   "wed": 5,
+   "fri": 14,
+   "sat": 3,
+   "note": "Cutback week. Try run 4 min / walk 1 min."
   },
   "7": {
-   "mon": 5,
-   "wed": 6,
-   "fri": 13,
+   "mon": 6,
+   "wed": 7,
+   "fri": 22,
    "sat": 4,
-   "note": "Cutback week. Try run 4 min / walk 30 s."
+   "note": "Try run 4 min / walk 30 s. 40 g/h."
   },
   "8": {
    "mon": 6,
    "wed": 8,
-   "fri": 20,
-   "sat": 5,
-   "note": "Race fuel locked in from here."
+   "fri": 25,
+   "sat": 4,
+   "note": "Race gels locked in, run-walk ratio fixed. 50 g/h."
   },
   "9": {
-   "mon": 6,
-   "wed": 8,
-   "fri": 23,
-   "sat": 5,
-   "note": ""
+   "mon": 5,
+   "wed": 6,
+   "fri": 16,
+   "sat": 4,
+   "note": "Cutback before the decision run."
   },
   "10": {
    "mon": 6,
    "wed": 8,
-   "fri": 26,
-   "sat": 5,
+   "fri": 28,
+   "sat": 4,
    "note": "Decision run Fri 8 Jan: full or half, each of us decides. Switch deadline 10 Jan."
   },
   "11": {
    "mon": 6,
    "wed": 8,
-   "fri": 28,
-   "sat": 5,
-   "note": "Longest run, about 3.5 hours. Race shoes, dirt path."
+   "fri": 30,
+   "sat": 4,
+   "note": "Peak, about 3h40. 60 g/h, race shoes, dirt path."
   },
   "12": {
-   "mon": 5,
+   "mon": 6,
    "wed": 6,
-   "fri": 16,
-   "sat": 4,
+   "fri": 18,
+   "sat": 3,
    "note": "Taper 1."
   },
   "13": {
    "mon": 5,
-   "wed": 4,
-   "fri": 10,
+   "wed": 5,
+   "fri": 12,
    "sat": 3,
    "note": "Taper 2."
   },
   "14": {
-   "mon": 4,
+   "mon": 5,
    "wed": 3,
    "fri": 42.2,
    "sat": 0,
