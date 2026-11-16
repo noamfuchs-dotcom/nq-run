@@ -4,7 +4,10 @@
   {
    "date": "2026-11-16",
    "km": 6,
-   "pace": "6:40"
+   "pace": "6:40",
+   "doneKm": 6.0,
+   "donePace": "6:00",
+   "verdict": "too fast"
   },
   {
    "date": "2026-11-18",
@@ -19,8 +22,24 @@
    "long": true
   }
  ],
- "coach": "16 km Friday! Slow and chatty, walk every 9 minutes, snack on the walks.",
+ "coach": "Lovely steady 6 km Monday; Wednesday let's slow to 6:50 and chat.",
  "log": [
+  {
+   "date": "2026-11-16",
+   "km": 6.0,
+   "pace": "6:00",
+   "hr": 164,
+   "verdict": "too fast",
+   "note": "Six steady kilometres and a lovely long walk home, just run them 40 seconds slower so you can chat the whole way."
+  },
+  {
+   "date": "2026-11-13",
+   "km": 11.0,
+   "pace": "6:14",
+   "hr": 174,
+   "verdict": "too fast",
+   "note": "Eleven strong kilometres with every walk break kept; the longer runs ahead want this much slower and chattier."
+  },
   {
    "date": "2026-11-11",
    "km": 5.0,
