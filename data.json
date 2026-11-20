@@ -19,11 +19,22 @@
    "date": "2026-11-20",
    "km": 16,
    "pace": "7:15",
-   "long": true
+   "long": true,
+   "doneKm": 16.3,
+   "donePace": "6:26",
+   "verdict": "too fast"
   }
  ],
- "coach": "Lovely steady 6 km Monday; Wednesday let's slow to 6:50 and chat.",
+ "coach": "Sixteen kilometres together, brilliant! Next Friday walk every break and slow to 7:15.",
  "log": [
+  {
+   "date": "2026-11-20",
+   "km": 16.3,
+   "pace": "6:26",
+   "hr": 157,
+   "verdict": "too fast",
+   "note": "16 km together, your longest run of the build, well done; next Friday take the full walk breaks and settle at 7:15 so the last kilometres feel calm."
+  },
   {
    "date": "2026-11-16",
    "km": 6.0,
