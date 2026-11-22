@@ -1,31 +1,25 @@
 {
- "week": 3,
+ "week": 4,
  "runs": [
   {
-   "date": "2026-11-16",
+   "date": "2026-11-23",
    "km": 6,
-   "pace": "6:40",
-   "doneKm": 6.0,
-   "donePace": "6:00",
-   "verdict": "too fast"
+   "pace": "6:40"
   },
   {
-   "date": "2026-11-18",
-   "km": 5,
+   "date": "2026-11-25",
+   "km": 6,
    "pace": "6:50",
    "time": "19:00"
   },
   {
-   "date": "2026-11-20",
-   "km": 16,
+   "date": "2026-11-27",
+   "km": 18,
    "pace": "7:15",
-   "long": true,
-   "doneKm": 16.3,
-   "donePace": "6:26",
-   "verdict": "too fast"
+   "long": true
   }
  ],
- "coach": "Sixteen kilometres together, brilliant! Next Friday walk every break and slow to 7:15.",
+ "coach": "18 km Friday: walk every break, keep it chatty, practice 30 g carbs an hour.",
  "log": [
   {
    "date": "2026-11-20",
