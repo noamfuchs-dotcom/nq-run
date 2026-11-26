@@ -10,7 +10,10 @@
    "date": "2026-11-25",
    "km": 6,
    "pace": "6:50",
-   "time": "19:00"
+   "time": "19:00",
+   "doneKm": 6.1,
+   "donePace": "6:35",
+   "verdict": "a bit fast"
   },
   {
    "date": "2026-11-27",
@@ -19,8 +22,16 @@
    "long": true
   }
  ],
- "coach": "18 km Friday: walk every break, keep it chatty, practice 30 g carbs an hour.",
+ "coach": "Lovely calm 6 km Wednesday; Friday 18 km, walk every break and chat.",
  "log": [
+  {
+   "date": "2026-11-25",
+   "km": 6.1,
+   "pace": "6:35",
+   "hr": 144,
+   "verdict": "a bit fast",
+   "note": "Nice calm start and a full 6 km together, just ease off in the middle kilometres so it stays chatty."
+  },
   {
    "date": "2026-11-20",
    "km": 16.3,
