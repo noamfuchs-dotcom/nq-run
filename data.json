@@ -19,11 +19,22 @@
    "date": "2026-11-27",
    "km": 18,
    "pace": "7:15",
-   "long": true
+   "long": true,
+   "doneKm": 15.0,
+   "donePace": "6:58",
+   "verdict": "short"
   }
  ],
- "coach": "Lovely calm 6 km Wednesday; Friday 18 km, walk every break and chat.",
+ "coach": "Calmest long run yet, 15 km together; Monday an easy 6 km.",
  "log": [
+  {
+   "date": "2026-11-27",
+   "km": 15.0,
+   "pace": "6:58",
+   "hr": 148,
+   "verdict": "short",
+   "note": "Your calmest long run yet, 15 km together at an easy chatty effort; next Friday we add the last few kilometres the same way."
+  },
   {
    "date": "2026-11-25",
    "km": 6.1,
