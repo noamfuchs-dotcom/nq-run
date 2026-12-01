@@ -4,7 +4,10 @@
   {
    "date": "2026-11-30",
    "km": 6,
-   "pace": "6:40"
+   "pace": "6:40",
+   "doneKm": 6.0,
+   "donePace": "6:15",
+   "verdict": "too fast"
   },
   {
    "date": "2026-12-02",
@@ -25,8 +28,16 @@
    "time": "07:00"
   }
  ],
- "coach": "Checkpoint week: 20 km Friday, easy and chatty, first Saturday jog.",
+ "coach": "Monday's 6 km done, just too quick; Wednesday easy and chatty at 6:50.",
  "log": [
+  {
+   "date": "2026-11-30",
+   "km": 6.0,
+   "pace": "6:15",
+   "hr": 158,
+   "verdict": "too fast",
+   "note": "Full 6 km done and a strong start to the week, but the middle kilometres drifted to 5:55, so let's keep Wednesday properly chatty."
+  },
   {
    "date": "2026-11-27",
    "km": 15.0,
