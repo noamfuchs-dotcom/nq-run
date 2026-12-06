@@ -1,34 +1,31 @@
 {
- "week": 5,
+ "week": 6,
  "runs": [
   {
-   "date": "2026-11-30",
+   "date": "2026-12-07",
    "km": 6,
-   "pace": "6:40",
-   "doneKm": 6.0,
-   "donePace": "6:15",
-   "verdict": "too fast"
+   "pace": "6:40"
   },
   {
-   "date": "2026-12-02",
+   "date": "2026-12-09",
    "km": 6,
    "pace": "6:50",
    "time": "19:00"
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-11",
    "km": 20,
    "pace": "7:15",
    "long": true
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-12",
    "km": 3,
    "pace": "7:00",
    "time": "07:00"
   }
  ],
- "coach": "Monday's 6 km done, just too quick; Wednesday easy and chatty at 6:50.",
+ "coach": "Week 5 again: our 20 km on Friday, run 4 / walk 1, nice and chatty.",
  "log": [
   {
    "date": "2026-11-30",
@@ -173,11 +170,11 @@
    "note": "Checkpoint 1 Fri 4 Dec: 20 km pain-free. Saturday recovery jogs start."
   },
   "6": {
-   "mon": 5,
-   "wed": 5,
-   "fri": 14,
+   "mon": 6,
+   "wed": 6,
+   "fri": 20,
    "sat": 3,
-   "note": "Cutback week. Try run 4 min / walk 1 min."
+   "note": "Repeat of week 5: the 20 km checkpoint wasn't run on 4 Dec. Try run 4 min / walk 1 min. 30 g/h."
   },
   "7": {
    "mon": 6,
