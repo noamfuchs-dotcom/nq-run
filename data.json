@@ -19,7 +19,10 @@
    "date": "2026-12-11",
    "km": 20,
    "pace": "7:15",
-   "long": true
+   "long": true,
+   "doneKm": 18.0,
+   "donePace": "6:26",
+   "verdict": "too fast"
   },
   {
    "date": "2026-12-12",
@@ -28,8 +31,16 @@
    "time": "07:00"
   }
  ],
- "coach": "Lovely easy 6 km! Friday's 20 km: slow, chatty, run 4 / walk 1.",
+ "coach": "18 km together, your longest yet! Next time start early and walk every 4 min.",
  "log": [
+  {
+   "date": "2026-12-11",
+   "km": 18.0,
+   "pace": "6:26",
+   "hr": 167,
+   "verdict": "too fast",
+   "note": "18 km is your longest run yet, well done both of you; next time start early and take the walk breaks from km 1 to make it feel easier."
+  },
   {
    "date": "2026-12-09",
    "km": 6.0,
