@@ -1,37 +1,31 @@
 {
- "week": 6,
+ "week": 7,
  "runs": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-14",
    "km": 6,
    "pace": "6:40"
   },
   {
-   "date": "2026-12-09",
-   "km": 6,
+   "date": "2026-12-16",
+   "km": 7,
    "pace": "6:50",
-   "time": "19:00",
-   "doneKm": 6.0,
-   "donePace": "6:02",
-   "verdict": "a bit fast"
+   "time": "19:00"
   },
   {
-   "date": "2026-12-11",
-   "km": 20,
+   "date": "2026-12-18",
+   "km": 22,
    "pace": "7:15",
-   "long": true,
-   "doneKm": 18.0,
-   "donePace": "6:26",
-   "verdict": "too fast"
+   "long": true
   },
   {
-   "date": "2026-12-12",
-   "km": 3,
+   "date": "2026-12-19",
+   "km": 4,
    "pace": "7:00",
    "time": "07:00"
   }
  ],
- "coach": "18 km together, your longest yet! Next time start early and walk every 4 min.",
+ "coach": "22 km Friday at 06:30: run 4 min, walk 30 s, easy all the way.",
  "log": [
   {
    "date": "2026-12-11",
