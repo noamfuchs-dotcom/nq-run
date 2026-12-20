@@ -1,31 +1,32 @@
 {
- "week": 7,
+ "week": 8,
  "runs": [
   {
-   "date": "2026-12-14",
-   "km": 6,
-   "pace": "6:40"
+   "date": "2026-12-21",
+   "km": 10,
+   "pace": "7:00",
+   "label": "Intervals 6x600 (~10 km)"
   },
   {
-   "date": "2026-12-16",
-   "km": 7,
+   "date": "2026-12-23",
+   "km": 8,
    "pace": "6:50",
    "time": "19:00"
   },
   {
-   "date": "2026-12-18",
-   "km": 22,
+   "date": "2026-12-25",
+   "km": 25,
    "pace": "7:15",
    "long": true
   },
   {
-   "date": "2026-12-19",
+   "date": "2026-12-26",
    "km": 4,
    "pace": "7:00",
    "time": "07:00"
   }
  ],
- "coach": "22 km Friday at 06:30: run 4 min, walk 30 s, easy all the way.",
+ "coach": "Monday is intervals 6x600. Friday 25 km: run 4 min, walk 1 min, race gels.",
  "log": [
   {
    "date": "2026-12-11",
@@ -200,11 +201,11 @@
    "note": "Try run 4 min / walk 30 s. 40 g/h."
   },
   "8": {
-   "mon": 6,
+   "mon": 10,
    "wed": 8,
    "fri": 25,
    "sat": 4,
-   "note": "Race gels locked in, run-walk ratio fixed. 50 g/h."
+   "note": "Mon intervals 6x600. Race gels locked in, run 4 min / walk 1 min fixed. 50 g/h."
   },
   "9": {
    "mon": 5,
