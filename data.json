@@ -1,32 +1,32 @@
 {
- "week": 8,
+ "week": 9,
  "runs": [
   {
-   "date": "2026-12-21",
-   "km": 10,
+   "date": "2026-12-28",
+   "km": 8,
    "pace": "7:00",
-   "label": "Intervals 6x600 (~10 km)"
+   "label": "Intervals 4x600 (~8 km)"
   },
   {
-   "date": "2026-12-23",
-   "km": 8,
+   "date": "2026-12-30",
+   "km": 6,
    "pace": "6:50",
    "time": "19:00"
   },
   {
-   "date": "2026-12-25",
-   "km": 25,
+   "date": "2027-01-01",
+   "km": 16,
    "pace": "7:15",
    "long": true
   },
   {
-   "date": "2026-12-26",
+   "date": "2027-01-02",
    "km": 4,
    "pace": "7:00",
    "time": "07:00"
   }
  ],
- "coach": "Monday is intervals 6x600. Friday 25 km: run 4 min, walk 1 min, race gels.",
+ "coach": "Lighter week to reset: Monday intervals 4x600, Friday 16 km, run 4 walk 1.",
  "log": [
   {
    "date": "2026-12-11",
@@ -208,11 +208,11 @@
    "note": "Mon intervals 6x600. Race gels locked in, run 4 min / walk 1 min fixed. 50 g/h."
   },
   "9": {
-   "mon": 5,
+   "mon": 8,
    "wed": 6,
    "fri": 16,
    "sat": 4,
-   "note": "Cutback before the decision run."
+   "note": "Mon intervals 4x600. Cutback before the decision run."
   },
   "10": {
    "mon": 6,
